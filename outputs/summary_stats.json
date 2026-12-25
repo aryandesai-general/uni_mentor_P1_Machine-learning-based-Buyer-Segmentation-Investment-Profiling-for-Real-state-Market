@@ -1,0 +1,315 @@
+{
+  "portfolio": {
+    "total_listings": 10000,
+    "sold_units": 7305,
+    "available_units": 2695,
+    "sell_through_pct": 73.05,
+    "unique_buyers": 2000,
+    "total_sales_volume_usd": 2520750960.84,
+    "mean_sale_price_usd": 345072.0,
+    "median_sale_price_usd": 330997.32,
+    "mean_price_per_sqft": 302.41,
+    "mean_spend_per_buyer": 1260375.48,
+    "median_spend_per_buyer": 1220893.17,
+    "mean_units_per_buyer": 3.652,
+    "units_min": 3,
+    "units_max": 13,
+    "loan_applied_pct": 36.8,
+    "corporate_pct": 5.15,
+    "investment_pct": 30.75,
+    "mean_satisfaction": 3.029
+  },
+  "group_hypothesis_tests": {
+    "total_investment": {
+      "anova_f": 1.8459,
+      "anova_p": 0.13677049134491712,
+      "kruskal_h": 7.3221,
+      "kruskal_p": 0.06230903623848778,
+      "eta_sq": 0.002767
+    },
+    "avg_price_per_unit": {
+      "anova_f": 0.2162,
+      "anova_p": 0.8852423325727192,
+      "kruskal_h": 0.6697,
+      "kruskal_p": 0.8803022397901948,
+      "eta_sq": 0.000325
+    },
+    "units_purchased": {
+      "anova_f": 2.0592,
+      "anova_p": 0.10364057548824662,
+      "kruskal_h": 7.0778,
+      "kruskal_p": 0.06945893422401782,
+      "eta_sq": 0.003085
+    },
+    "avg_sqft": {
+      "anova_f": 0.147,
+      "anova_p": 0.9316342233355435,
+      "kruskal_h": 0.346,
+      "kruskal_p": 0.951150178873178,
+      "eta_sq": 0.000221
+    },
+    "office_ratio": {
+      "anova_f": 0.0366,
+      "anova_p": 0.9906329927407552,
+      "kruskal_h": 0.133,
+      "kruskal_p": 0.9876086811617858,
+      "eta_sq": 5.5e-05
+    },
+    "age": {
+      "anova_f": 1.6099,
+      "anova_p": 0.1850529058330589,
+      "kruskal_h": 4.6201,
+      "kruskal_p": 0.20182059504443509,
+      "eta_sq": 0.002414
+    },
+    "satisfaction_score": {
+      "anova_f": 1.1486,
+      "anova_p": 0.32812645886564507,
+      "kruskal_h": 3.4886,
+      "kruskal_p": 0.3222481351226084,
+      "eta_sq": 0.001723
+    }
+  },
+  "group_categorical_tests": {
+    "country": {
+      "chi2": 6000.0,
+      "dof": 27,
+      "p_value": 0.0,
+      "cramers_v": 1.0
+    },
+    "client_type": {
+      "chi2": 0.9253,
+      "dof": 3,
+      "p_value": 0.8193250187885454,
+      "cramers_v": 0.0215
+    },
+    "acquisition_purpose": {
+      "chi2": 4.0961,
+      "dof": 3,
+      "p_value": 0.2512744814292628,
+      "cramers_v": 0.0453
+    },
+    "loan_applied": {
+      "chi2": 0.3499,
+      "dof": 3,
+      "p_value": 0.9503784570964322,
+      "cramers_v": 0.0132
+    },
+    "referral_channel": {
+      "chi2": 8.8831,
+      "dof": 6,
+      "p_value": 0.18026233273497577,
+      "cramers_v": 0.0471
+    },
+    "gender": {
+      "chi2": 1.704,
+      "dof": 3,
+      "p_value": 0.6360550856844787,
+      "cramers_v": 0.0292
+    }
+  },
+  "group_confidence_intervals": {
+    "USA (G1)": {
+      "n": 1538,
+      "mean_spend": 1269852.05,
+      "mean_spend_ci95": [
+        1253519.97,
+        1287627.11
+      ],
+      "median_spend": 1239302.19,
+      "median_spend_ci95": [
+        1216664.82,
+        1256498.7
+      ],
+      "loan_count": 564,
+      "loan_pct": 36.67,
+      "loan_wilson_ci95_pct": [
+        34.3,
+        39.11
+      ],
+      "corporate_count": 80,
+      "corporate_pct": 5.2
+    },
+    "Mexico (G2)": {
+      "n": 40,
+      "mean_spend": 1210743.67,
+      "mean_spend_ci95": [
+        1138280.17,
+        1286387.98
+      ],
+      "median_spend": 1178503.32,
+      "median_spend_ci95": [
+        1138096.86,
+        1256797.4
+      ],
+      "loan_count": 16,
+      "loan_pct": 40.0,
+      "loan_wilson_ci95_pct": [
+        26.35,
+        55.4
+      ],
+      "corporate_count": 3,
+      "corporate_pct": 7.5
+    },
+    "Canada (G3)": {
+      "n": 85,
+      "mean_spend": 1207422.89,
+      "mean_spend_ci95": [
+        1136506.95,
+        1285503.75
+      ],
+      "median_spend": 1154671.2,
+      "median_spend_ci95": [
+        1072452.07,
+        1252827.37
+      ],
+      "loan_count": 33,
+      "loan_pct": 38.82,
+      "loan_wilson_ci95_pct": [
+        29.16,
+        49.45
+      ],
+      "corporate_count": 3,
+      "corporate_pct": 3.53
+    },
+    "Other 7 (G4)": {
+      "n": 337,
+      "mean_spend": 1236373.35,
+      "mean_spend_ci95": [
+        1199628.7,
+        1275807.88
+      ],
+      "median_spend": 1182889.92,
+      "median_spend_ci95": [
+        1131490.64,
+        1225657.22
+      ],
+      "loan_count": 123,
+      "loan_pct": 36.5,
+      "loan_wilson_ci95_pct": [
+        31.54,
+        41.76
+      ],
+      "corporate_count": 17,
+      "corporate_pct": 5.04
+    }
+  },
+  "apartment_vs_office": {
+    "apartment_n": 6225,
+    "office_n": 1080,
+    "apartment_mean_price": 341286.0,
+    "office_mean_price": 366894.07,
+    "price_welch_t": 5.594,
+    "price_welch_p": 2.658708637141843e-08,
+    "apartment_mean_ppsf": 300.43,
+    "office_mean_ppsf": 313.84,
+    "ppsf_welch_t": 11.9443,
+    "ppsf_welch_p": 2.529034726378119e-31,
+    "ppsf_mannwhitney_u": 4107630.0,
+    "ppsf_mannwhitney_p": 1.986517740733225e-31
+  },
+  "ols_listing_price": {
+    "r_squared": 0.924,
+    "adj_r_squared": 0.9238,
+    "sqft_coef_usd": 302.21,
+    "office_premium_usd": 16440.72,
+    "office_premium_p": 5.946138912704486e-42,
+    "variance_share_pct": {
+      "C(unit_category)": 0.2137,
+      "C(tower_number)": 0.0198,
+      "floor_area_sqft": 91.422,
+      "Residual": 8.3446
+    }
+  },
+  "ols_buyer_spend_no_volume": {
+    "r_squared": 0.0143,
+    "adj_r_squared": 0.0064,
+    "f_stat": 1.8032,
+    "f_pvalue": 0.025722318639548526,
+    "variance_share_pct": {
+      "C(country)": 0.6469,
+      "C(client_type)": 0.0091,
+      "C(acquisition_purpose)": 0.0153,
+      "C(loan_applied)": 0.0,
+      "C(referral_channel)": 0.1728,
+      "age": 0.293,
+      "satisfaction_score": 0.2444,
+      "Residual": 98.6184
+    }
+  },
+  "temporal_2024_vs_2025": {
+    "sold_2024_n": 4414,
+    "sold_2025_n": 2891,
+    "volume_2024_usd": 1520982665.02,
+    "volume_2025_usd": 999768295.82,
+    "mean_price_2024": 344581.48,
+    "mean_price_2025": 345820.93,
+    "mean_ppsf_2024": 302.16,
+    "mean_ppsf_2025": 302.79,
+    "price_welch_t": 0.3919,
+    "price_welch_p": 0.6951469107412979,
+    "ppsf_welch_t": 0.8885,
+    "ppsf_welch_p": 0.3743316982380307,
+    "office_share_2024_pct": 14.34,
+    "office_share_2025_pct": 15.46
+  },
+  "tower_range": {
+    "min_sell_through_pct": 68.53,
+    "max_sell_through_pct": 80.04,
+    "min_ppsf": 300.34,
+    "max_ppsf": 305.14
+  },
+  "ablation": [
+    {
+      "specification": "Full (33 features)",
+      "n_features": 33,
+      "silhouette": 0.356757,
+      "davies_bouldin": 1.824292,
+      "inertia": 50049.907772,
+      "pca_pc1_var_pct": 12.2245,
+      "pca_pc2_var_pct": 7.629403,
+      "pca_2d_var_pct": 19.853903,
+      "ari_vs_full_kmeans": 1.0,
+      "spend_r2_pct": 0.276673,
+      "stability_median_ari": 0.936678,
+      "stability_q25_ari": 0.936678,
+      "stability_q75_ari": 0.953699,
+      "stability_min_ari": 0.883754,
+      "stability_max_ari": 0.953699
+    },
+    {
+      "specification": "No Geography (13 features)",
+      "n_features": 13,
+      "silhouette": 0.153445,
+      "davies_bouldin": 1.876315,
+      "inertia": 18987.69733,
+      "pca_pc1_var_pct": 19.05235,
+      "pca_pc2_var_pct": 11.695858,
+      "pca_2d_var_pct": 30.748208,
+      "ari_vs_full_kmeans": -0.004468,
+      "spend_r2_pct": 39.596912,
+      "stability_median_ari": 0.966232,
+      "stability_q25_ari": 0.96096,
+      "stability_q75_ari": 0.974319,
+      "stability_min_ari": 0.766075,
+      "stability_max_ari": 0.987339
+    },
+    {
+      "specification": "Purchases Only (5 features)",
+      "n_features": 5,
+      "silhouette": 0.302679,
+      "davies_bouldin": 1.097198,
+      "inertia": 4345.137751,
+      "pca_pc1_var_pct": 49.352143,
+      "pca_pc2_var_pct": 29.620985,
+      "pca_2d_var_pct": 78.973128,
+      "ari_vs_full_kmeans": -0.003159,
+      "spend_r2_pct": 58.994506,
+      "stability_median_ari": 0.984382,
+      "stability_q25_ari": 0.975342,
+      "stability_q75_ari": 0.987752,
+      "stability_min_ari": 0.960219,
+      "stability_max_ari": 0.995614
+    }
+  ]
+}

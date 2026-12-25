@@ -1,0 +1,63 @@
+{
+  "raw_listings_rows": 10000,
+  "raw_listings_columns": 9,
+  "raw_clients_rows": 2000,
+  "raw_clients_columns": 12,
+  "duplicate_listing_ids": 0,
+  "duplicate_client_ids": 0,
+  "raw_client_nulls_total": 0,
+  "raw_listing_nulls_client_ref": 2695,
+  "available_inventory_rows": 2695,
+  "sold_rows": 7305,
+  "sold_rows_missing_client_ref": 0,
+  "orphan_client_refs": 0,
+  "clients_with_zero_purchases": 0,
+  "reconciled_spend_diff_usd": 0.0,
+  "reconciled_unit_count_diff": 0,
+  "currency_formatted_prices": 10000,
+  "price_min": 97402.8,
+  "price_mean": 344374.68,
+  "price_max": 736652.27,
+  "floor_area_min": 410.71,
+  "floor_area_max": 1957.16,
+  "date_format_audit": {
+    "unique_raw_transaction_dates": 24,
+    "raw_date_examples": [
+      "01-01-2024",
+      "01-01-2025",
+      "02-01-2024",
+      "02-01-2025",
+      "03-01-2024",
+      "03-01-2025"
+    ],
+    "archived_date_min": "2024-01-01",
+    "archived_date_max": "2025-01-12",
+    "archived_unique_months": 2,
+    "reconstructed_mmdd_min": "2024-01-01",
+    "reconstructed_mmdd_max": "2025-12-01",
+    "reconstructed_unique_months": 24,
+    "dob_slash_mmddyyyy_count": 1145,
+    "dob_dash_mmddyyyy_count": 855,
+    "diagnosis": "Raw transaction_date values (01-01-2024 through 12-01-2025, 24 values) follow MM-DD-YYYY monthly cadence matching client DOB format. Archived dayfirst parsing inverted them into Jan 1-12 of 2024 and 2025."
+  },
+  "pii_columns_in_raw_clients": [
+    "first_name",
+    "last_name",
+    "date_of_birth"
+  ],
+  "pii_excluded_from_model_and_dashboard": true,
+  "label_normalizations": {
+    "client_type_Company_to_Corporate": 103,
+    "acquisition_purpose_Home_to_Personal_use": 1385,
+    "gender_M_to_Male": 1012,
+    "gender_F_to_Female": 988
+  },
+  "age_min": 26,
+  "age_median": 57.0,
+  "age_max": 95,
+  "towers": 20,
+  "countries": 10,
+  "regions": 57,
+  "encoded_feature_count": 33,
+  "geographic_feature_count": 20
+}

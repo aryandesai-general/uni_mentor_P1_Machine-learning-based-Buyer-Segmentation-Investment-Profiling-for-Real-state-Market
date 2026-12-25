@@ -1,0 +1,4 @@
+specification,n_features,silhouette,davies_bouldin,inertia,pca_pc1_var_pct,pca_pc2_var_pct,pca_2d_var_pct,ari_vs_full_kmeans,spend_r2_pct,stability_median_ari,stability_q25_ari,stability_q75_ari,stability_min_ari,stability_max_ari
+Full (33 features),33,0.356757,1.824292,50049.907772,12.2245,7.629403,19.853903,1.0,0.276673,0.936678,0.936678,0.953699,0.883754,0.953699
+No Geography (13 features),13,0.153445,1.876315,18987.69733,19.05235,11.695858,30.748208,-0.004468,39.596912,0.966232,0.96096,0.974319,0.766075,0.987339
+Purchases Only (5 features),5,0.302679,1.097198,4345.137751,49.352143,29.620985,78.973128,-0.003159,58.994506,0.984382,0.975342,0.987752,0.960219,0.995614
