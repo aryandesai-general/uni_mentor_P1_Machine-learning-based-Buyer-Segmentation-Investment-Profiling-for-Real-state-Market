@@ -18,8 +18,8 @@ An end-to-end unsupervised learning, statistical testing, and data-quality audit
 .
 ├── Real_Estate_Buyer_Segmentation_Paper.pdf   # Monochrome academic research paper (7 pages)
 ├── Real_Estate_Buyer_Segmentation_Paper.docx  # Editable Word / Google Docs version
-├── dashboard.py                               # Interactive 6-tab Streamlit analytics dashboard
-├── .streamlit/config.toml                     # Streamlit theme & browser configuration
+├── dashboard.py                               # Interactive 4-tab Streamlit analytics dashboard
+├── .streamlit/config.toml                     # Dark theme & Streamlit configuration
 ├── data/
 │   ├── raw_listings.csv                       # Original raw listings (10,000 rows, untouched)
 │   ├── raw_clients.csv                        # Original raw clients (2,000 rows, untouched)
@@ -54,12 +54,12 @@ An end-to-end unsupervised learning, statistical testing, and data-quality audit
 
 ## Dashboard Tabs (`dashboard.py`)
 
-1. **Overview** — PCA projection with centroids, buyer share donut, spend IQR (P10–P90), buyer vs. spend share, spend vs. units bubble, and z-score radar.
-2. **Sensitivity & Stability** — Live feature-set ablation table (33 / 13 / 5 inputs), spend `R²` vs. ARI bars, 30-seed resampling boxplot, contingency overlap heatmap, PCA loadings, and centroid z-score heatmap.
-3. **Buyer Behavior** — Purchase purpose, referral channel, client type, loan application rate, spend/age violins, satisfaction distribution, and Pearson correlation matrix.
-4. **Geography** — Natural Earth choropleth, countries by total spend, mean vs. median dumbbell/bar, top 12 regions, and Country × Group matrix.
-5. **Property Portfolio** — Tower sell-through, avg `$/sqft` by tower, category mix, price vs. floor area with OLS fit, price histogram, and office ratio by group.
-6. **Model Diagnostics & Data** — `K = 2–8` Silhouette, Davies–Bouldin, Inertia curves, per-sample Silhouette blade profile, segment profile table, and PII-free buyer directory with CSV exports.
+Inline **Geography / Spending** toggle sits in the top header beside a collapsible **Filters** bar, a `$2.52B` hero card with a 24-month sales sparkline, and a 2×2 KPI grid.
+
+1. **Snapshot** — Spend range by group (median & IQR), buyers by group donut, spend variance explained bars (`0.3%` / `39.6%` / `59.0%`), and breakdown bars for Channel, Loan, Purpose, and Type.
+2. **Regions** — Dark-theme world choropleth (`Buyers` / `Volume`), buyers by country bar, and top 10 regions by volume.
+3. **Towers** — Portfolio KPIs, reconstructed monthly sales volume (2024–2025), price per sqft (`Apartment` vs. `Office`), size vs. sale price scatter with trendlines, and stacked inventory across towers 1–20.
+4. **Buyers** — Spend distribution histogram, satisfaction ratings (1–5), group summary table, searchable PII-free buyer directory, and CSV export.
 
 ## Deploy on Streamlit Community Cloud
 
